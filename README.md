@@ -81,38 +81,6 @@ The application package will grow as the MVP is implemented (`api`, `models`, `s
 - Git
 - PostgreSQL (local or hosted, e.g. Neon/Supabase) — later stage
 
-### Setup (placeholder)
-
-```bash
-git clone https://github.com/<your-username>/lets-play.git
-cd lets-play
-python -m venv .venv
-
-# Windows
-.venv\Scripts\activate
-
-# macOS / Linux
-source .venv/bin/activate
-
-pip install -r requirements.txt
-cp .env.example .env
-uvicorn app.main:app --reload
-```
-
----
-
-## Environment variables
-
-Create `.env` from `.env.example` (file will be added with the scaffold). Typical keys:
-
-- `DATABASE_URL`
-- `SECRET_KEY`
-- `AI_API_KEY`
-- `ENVIRONMENT=development`
-
-Never commit real secrets.
-
----
 
 ## Product notes
 
